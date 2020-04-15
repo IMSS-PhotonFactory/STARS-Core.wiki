@@ -1,6 +1,6 @@
 # Welcome to the STARS-Core wiki!
 
-STARS (Simple Transmission and Retrieval System) is a message transferring software for small scale control systems with TCP/IP sockets, which works on various types of operating systems.
+STARS (**S**imple **T**ransmission **a**nd **R**etrieval **S**ystem) is a message transferring software for small scale control systems with TCP/IP sockets, which works on various types of operating systems.
 
 STARS is;
 - Extremely simple,
