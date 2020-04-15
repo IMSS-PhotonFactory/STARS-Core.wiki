@@ -17,9 +17,3 @@ STARS is;
 
 - [STARS tutorial](STARS_Tutorial.pdf) (PDF A5, fits screen or tablet, in Japanse, Ver.1.1 27 Mar 2013, 1.67MB)
 - [STARS tutorial](STARS_Tutorial_A4.pdf) (PDF A4 for printing, in Japanse, Ver.1.1 27 Mar 2013, 1.33MB)
-
----
-
-Copyright © 2017 Takashi Kosuge, Yasuko Nagatani, Hiroaki Nitani, Haruno Ishii  
-Release under the MIT License.
-https://opensource.org/licenses/mit-license.php
